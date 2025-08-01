@@ -1,0 +1,47 @@
+body{
+  background-color: #24353f;
+  font-family: sans-serif;
+}
+.login-content{
+  background-color: #24353f;
+}
+.box{
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+h1{
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 48px;
+  color: #17a2b8;
+}
+.form-control{
+  background-color: transparent;
+}
+.form-control::placeholder{
+  color: #495057 !important;
+}
+.form-control:focus{
+  background-color: #e6f0fa;
+  color: #000;                  
+  border-color: #17a2b8;        
+  outline: none;
+  box-shadow: none;
+}
+.submit-btn{
+  border:1px solid #17a2b8;
+  color: #17a2b8;
+  transition: all .3s;
+}
+.submit-btn:hover{
+  background-color: #17a2b8;
+  color: white;
+}
+.question  a:hover{
+  text-decoration: underline !important;
+}
+#logOutBtn{
+  color: #ffffff80;
+}
+#logOutBtn:hover{
+  color:#fff;
+}
